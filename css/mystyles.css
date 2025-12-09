@@ -1,0 +1,22 @@
+body{
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background-color: bisque;
+}
+
+h1{
+    font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+.customFont{
+    font-family: "Comic Sans MS", cursive, sans-serif !important;
+}
+
+h2{
+    color: dimgray;
+    background-color: antiquewhite;
+}
+
+.imagecustom{
+    width: 40%
+    left: 0
+    right: 0}
